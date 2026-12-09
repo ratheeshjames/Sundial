@@ -1,0 +1,6 @@
+{
+  "name": "Sundial",
+  "description": "Offline-first Pomodoro focus studio, hierarchical task organizer, time-blocking planner, botanical growth tracker, and telemetry suite for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

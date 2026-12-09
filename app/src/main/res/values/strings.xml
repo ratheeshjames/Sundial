@@ -1,0 +1,141 @@
+<resources>
+    <string name="app_name">Sundial</string>
+
+    <!-- Top-Level Navigation Destinations -->
+    <string name="nav_focus">Focus</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_grove">Grove</string>
+
+    <!-- Common Actions & Accessibility -->
+    <string name="action_back">Navigate back</string>
+    <string name="action_settings">Open settings</string>
+    <string name="action_stealth_on">Stealth mode active, tap to reveal names</string>
+    <string name="action_stealth_off">Stealth mode inactive, tap to redact sensitive names</string>
+    <string name="action_lock_app">Lock Sundial</string>
+    <string name="action_unlock_app">Unlock Sundial</string>
+    <string name="action_fullscreen_clock">Open fullscreen flip clock</string>
+    <string name="action_calendar_schedule">Open time-blocking calendar</string>
+    <string name="action_timer_settings">Timer preferences</string>
+    <string name="action_battery_reliability">Battery reliability setup</string>
+    <string name="action_start_session">Start Focus</string>
+    <string name="action_pause_session">Pause</string>
+    <string name="action_resume_session">Resume</string>
+    <string name="action_reset_session">Reset</string>
+    <string name="action_ambient_mixer">Ambient Mixer</string>
+    <string name="action_dismiss">Done</string>
+
+    <!-- Stealth Masking -->
+    <string name="stealth_redacted_task">Private Focus Block</string>
+    <string name="stealth_redacted_project">Confidential Studio</string>
+    <string name="stealth_badge">Stealth</string>
+
+    <!-- App Lock / Biometric Privacy Gate -->
+    <string name="lock_screen_title">Sundial Locked</string>
+    <string name="lock_screen_subtitle">Authenticate with biometrics or your device PIN to resume your private focus studio.</string>
+    <string name="lock_prompt_title">Unlock Sundial</string>
+    <string name="lock_prompt_subtitle">Verify identity to access your studio, tasks, and telemetry.</string>
+    <string name="lock_error_unavailable">Device biometric or credential lock is unavailable. Unlocking locally.</string>
+
+    <!-- Focus Studio -->
+    <string name="focus_studio_title">Focus Studio</string>
+    <string name="focus_studio_subtitle">Precision circadian Pomodoro instrument</string>
+    <string name="focus_mode_deep">Deep Work</string>
+    <string name="focus_mode_short_break">Short Break</string>
+    <string name="focus_mode_long_break">Long Break</string>
+    <string name="focus_circadian_label">Circadian Palette</string>
+    <string name="focus_mini_timer_return">Return to active Focus session</string>
+    <string name="focus_hero_banner_desc">Carved stone and brass sundial terrace at sunrise</string>
+    <string name="focus_ambient_sheet_title">Ambient Soundscape Mixer</string>
+    <string name="focus_ambient_sheet_desc">Layer tactile acoustic textures offline during Stage 2 audio engine rollout.</string>
+
+    <!-- Tasks & Time Blocking -->
+    <string name="tasks_title">Tasks</string>
+    <string name="tasks_search_placeholder">Search tasks, projects, or tags</string>
+    <string name="tasks_open_schedule">Time Blocks</string>
+    <string name="tasks_detail_title">Task Dossier</string>
+    <string name="calendar_schedule_title">Time-Blocking Schedule</string>
+
+    <!-- Insights & Telemetry -->
+    <string name="insights_title">Insights</string>
+    <string name="insights_tab_today">Today</string>
+    <string name="insights_tab_week">Week</string>
+    <string name="insights_tab_patterns">Circadian</string>
+    <string name="insights_export_ready">Offline Telemetry Ready</string>
+
+    <!-- Botanical Grove -->
+    <string name="grove_title">Grove</string>
+    <string name="grove_sanctuary_desc">Sunlit botanical glasshouse with terracotta planters and olive saplings</string>
+    <string name="grove_sunlight_hours">Sunlight Harvested</string>
+    <string name="grove_circles_title">Accountability Circles</string>
+
+    <!-- Settings & Secondary Routes -->
+    <string name="settings_title">Studio Settings</string>
+    <string name="settings_appearance_section">Material 3 Expressive Appearance</string>
+    <string name="settings_dynamic_color">Dynamic Wallpaper Color</string>
+    <string name="settings_dynamic_color_desc">Blend Android 12+ system tones with Sundial surfaces</string>
+    <string name="settings_oled_black">True OLED Pitch-Black Mode</string>
+    <string name="settings_oled_black_desc">Pure #000000 canvas in dark theme for nocturnal focus</string>
+    <string name="settings_privacy_section">Privacy &amp; Security</string>
+    <string name="settings_app_lock">Biometric App Lock</string>
+    <string name="settings_app_lock_desc">Gate Sundial behind fingerprint, face, or device PIN</string>
+    <string name="settings_stealth_default">Stealth Mode Redaction</string>
+    <string name="settings_stealth_default_desc">Mask sensitive task and project titles across the studio</string>
+    <string name="settings_modules_section">Studio Diagnostics &amp; Timing</string>
+    <string name="timer_settings_title">Timer Calibration</string>
+    <string name="battery_reliability_title">Battery &amp; Alarm Reliability</string>
+    <string name="flip_clock_title">Fullscreen Flip Clock</string>
+    <string name="permission_notifications_label">Session Notifications</string>
+    <string name="permission_exact_alarm_label">Exact Alarm Cadence</string>
+    <string name="permission_battery_label">Unrestricted Background Timer</string>
+    <string name="permission_overlay_label">Floating Focus Overlay</string>
+    <string name="permission_grant">Configure</string>
+    <string name="permission_granted">Active</string>
+
+    <!-- Stage 3: Focus Studio, Service, Tasks, Calendar -->
+    <string name="focus_select_task_placeholder">Select a task…</string>
+    <string name="focus_clear_task">Unbind task</string>
+    <string name="focus_continue_session">Continue</string>
+    <string name="focus_stop_session">Stop</string>
+    <string name="focus_start_break">Start Break</string>
+    <string name="focus_skip_break">Skip Break</string>
+    <string name="focus_extend_5m">+5m</string>
+    <string name="focus_extend_10m">+10m</string>
+    <string name="focus_session_complete">Session Complete</string>
+    <string name="focus_strict_mode">Strict Mode</string>
+    <string name="focus_timer_mode">Timer Mode</string>
+    <string name="focus_cancel">Cancel</string>
+    <string name="focus_confirm">Confirm</string>
+    <string name="focus_notification_channel_timer">Active Focus Timer</string>
+    <string name="focus_notification_channel_alerts">Focus Alerts &amp; Reminders</string>
+
+    <string name="tasks_add_placeholder">Add a task…</string>
+    <string name="tasks_show_completed">Show Completed Tasks</string>
+    <string name="tasks_hide_completed">Hide Completed Tasks</string>
+    <string name="tasks_batch_edit">Batch Edit</string>
+    <string name="tasks_sort_by">Sort By</string>
+    <string name="tasks_menu_open">Open task lists drawer</string>
+    <string name="tasks_undo">Undo</string>
+
+    <string name="calendar_scheduled_col">Scheduled</string>
+    <string name="calendar_completed_col">Completed</string>
+    <string name="calendar_unscheduled_drawer">Unscheduled Tasks</string>
+    <string name="calendar_export_ics">Export .ics calendar</string>
+    <string name="calendar_quick_schedule">Quick schedule task</string>
+
+    <!-- Stage 4: Jetpack Glance Home-Screen Widgets -->
+    <string name="widget_quick_capture_label">Sundial Quick Capture</string>
+    <string name="widget_quick_capture_desc">Add a task or launch a Pomodoro sprint directly from your home screen</string>
+    <string name="widget_active_timer_label">Sundial Active Timer</string>
+    <string name="widget_active_timer_desc">Live tabular countdown with quick Play and Pause controls</string>
+    <string name="widget_task_checklist_label">Sundial Task Checklist</string>
+    <string name="widget_task_checklist_desc">Scrollable task checklist with smart-list filter, completion radios, and focus launch</string>
+    <string name="widget_daily_summary_label">Sundial Focus Today</string>
+    <string name="widget_daily_summary_desc">Compact daily focus badge and total time focused today</string>
+    <string name="widget_monthly_bar_label">Sundial Monthly Focus</string>
+    <string name="widget_monthly_bar_desc">31-day vertical focus bar chart with monthly total hours</string>
+    <string name="widget_weekly_stacked_label">Sundial Weekly Projects</string>
+    <string name="widget_weekly_stacked_desc">7-day project color-coded stacked focus bar chart</string>
+    <string name="widget_today_circadian_label">Sundial Today Circadian</string>
+    <string name="widget_today_circadian_desc">24-hour sun-to-moon focus strip and top focused tasks today</string>
+</resources>

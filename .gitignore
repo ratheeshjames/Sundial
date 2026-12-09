@@ -1,0 +1,61 @@
+# ==============================================================================
+# Sundial (com.studio.sundial) — .gitignore
+# ==============================================================================
+
+# Gradle & Build Outputs
+.gradle/
+build/
+app/build/
+*/build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.log
+
+# Keystores, Signing Material & Local Secrets (NEVER COMMIT)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.bks
+*.pem
+*.b64
+*.b64.txt
+keystore.properties
+signing.properties
+local.properties
+.env
+.env.local
+
+# IntelliJ IDEA / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+!.idea/codeStyles/
+.navigation/
+.android-preview/
+
+# Profiling, Heap Dumps & Temporary Files
+*.hprof
+*.tmp
+*.swp
+*.swo
+*~
+
+# macOS & Windows OS Artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
